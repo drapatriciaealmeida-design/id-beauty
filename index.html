@@ -143,6 +143,17 @@ footer{background:var(--caramelo);color:#fff;text-align:center;padding:22px 20px
   .card.aberto .mais{display:none}
 }
 </style>
+<!-- Meta Pixel: Pixel Reconecta Patricia (4328643380708077) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','4328643380708077');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4328643380708077&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
 
@@ -286,7 +297,7 @@ footer{background:var(--caramelo);color:#fff;text-align:center;padding:22px 20px
   var numero='5548991020709';
   var msg='Olá! Vim do anúncio do Protocolo ID Beauty e quero saber mais sobre o mapeamento facial.';
   var link='https://wa.me/'+numero+'?text='+encodeURIComponent(msg);
-  document.querySelectorAll('a.wa').forEach(function(a){a.href=link;a.target='_blank';a.rel='noopener';});
+  document.querySelectorAll('a.wa').forEach(function(a){a.href=link;a.target='_blank';a.rel='noopener';a.addEventListener('click',function(){if(window.fbq)fbq('track','Contact',{content_name:'WhatsApp ID Beauty'});});});
   document.querySelectorAll('.card').forEach(function(c){var b=document.createElement('button');b.className='mais';b.type='button';b.textContent='Ler tudo';b.onclick=function(){c.classList.add('aberto')};c.appendChild(b);});
   var fixo=document.getElementById('fixo'), topo=document.querySelector('.topo');
   if('IntersectionObserver' in window){
